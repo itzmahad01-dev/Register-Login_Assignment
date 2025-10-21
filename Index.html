@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register & Login System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <div class="register-box" id="registerBox">
+    <h2>Create Account</h2>
+
+    <input type="text" id="name" placeholder="Full Name">
+    <input type="email" id="email" placeholder="Email Address">
+    <input type="password" id="password" placeholder="Password">
+
+    <button onclick="register()">Register</button>
+    <p>Already have an account? <a href="#" onclick="showLogin()">Login here</a></p>
+  </div>
+
+
+  <div class="register-box" id="loginBox" style="display:none;">
+    <h2>Login</h2>
+
+    <input type="email" id="loginEmail" placeholder="Enter your email">
+    <button onclick="login()">Login</button>
+
+    <p>Don’t have an account? <a href="#" onclick="showRegister()">Register here</a></p>
+  </div>
+
+  <div class="register-box" id="userInfoBox" style="display:none;">
+    <h2>Welcome!</h2>
+    <div id="userInfo"></div>
+    <button onclick="logout()">Logout</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

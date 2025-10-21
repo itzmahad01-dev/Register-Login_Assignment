@@ -1,0 +1,89 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #141e30, #243b55);
+}
+
+.register-box {
+  width: 350px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+  padding: 40px 30px;
+  color: #fff;
+  text-align: center;
+}
+
+.register-box h2 {
+  margin-bottom: 25px;
+  color: #00e5ff;
+}
+
+.register-box input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.register-box input:focus {
+  background: rgba(255,255,255,0.25);
+  box-shadow: 0 0 8px #00e5ff;
+}
+
+.register-box button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: #00e5ff;
+  border: none;
+  border-radius: 8px;
+  color: #000;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.register-box button:hover {
+  background: #00bcd4;
+  box-shadow: 0 0 10px #00e5ff;
+}
+
+.register-box p {
+  margin-top: 15px;
+  font-size: 13px;
+  color: #ccc;
+}
+
+.register-box a {
+  color: #00e5ff;
+  text-decoration: none;
+}
+
+.register-box a:hover {
+  text-decoration: underline;
+}
+
+#userInfo {
+  text-align: left;
+  font-size: 14px;
+  color: #fff;
+  line-height: 1.8;
+}
+
+#userInfo strong {
+  color: #00e5ff;
+}
